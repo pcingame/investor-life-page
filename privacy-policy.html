@@ -33,7 +33,7 @@
 
 <p><a href="./">← Đầu tư từ Đâu</a></p>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 16 November 2026</p>
+<p class="updated">Last updated: 5 December 2026</p>
 <p>This policy explains how <strong>pcingame</strong> ("we") handles information in the
 mobile game <strong>Đầu tư từ Đâu</strong> (also called Investor Life, the "App"). The App
 is a simulation that uses virtual money only. It is not financial or investment advice.</p>
@@ -43,7 +43,10 @@ is a simulation that uses virtual money only. It is not financial or investment 
 <ul>
   <li>No sign-up required, no real name. Your game is saved <strong>on your device</strong>. Linking a Google or Apple account (to recover your data) is optional.</li>
   <li><strong>Online features are optional and off by default.</strong> Only if you turn them
-  on does the App send data to our server (section 3).</li>
+  on does the App send your game, name or scores to our server (section 3).</li>
+  <li>Released versions of the App use <strong>Firebase Crashlytics and Analytics</strong> (Google).
+  They send crash reports and anonymous usage data <strong>even when online features are off</strong>
+  (section 2). It is not linked to a name or account and not used for advertising.</li>
   <li>Optional rewarded ads (Google AdMob on iOS, Unity Ads on Android) and in-app purchases (Apple App Store on iOS, Vietnamese bank transfer on Android).</li>
   <li>We do <strong>not</strong> sell your data.</li>
 </ul>
@@ -52,6 +55,24 @@ is a simulation that uses virtual money only. It is not financial or investment 
 <p>Game progress, settings, past runs and achievements are stored in the App's local
 storage. They are not sent to us unless you turn on online features. Uninstalling the App
 deletes them. The optional daily reminder is a local notification scheduled on your device.</p>
+<p>The optional <em>My real life</em> mode asks you to type a few figures (monthly income and
+expenses, cash, debt, a goal and your age) to start a simulation. These figures and that game stay
+<strong>only on your device</strong>: they are never sent to our server or to anyone else, never
+appear on leaderboards or in two-player rooms, and are not included in backups or cloud saves. You
+can erase them at any time with <em>Delete my numbers</em>.</p>
+<p>When it opens, the App asks <strong>Firebase Remote Config</strong> (Google) for the latest
+version number so it can tell you about updates. This sends Google a random Firebase installation
+ID, technical details (app version, operating system, language and region) and your IP address. It
+does not send your game progress. Uninstalling the App removes the ID.</p>
+<p>Released versions also use <strong>Firebase Crashlytics</strong> and <strong>Firebase Analytics</strong>
+(Google), whether or not you turn on online features. Crashlytics sends a crash report when the App
+fails (error details, device model, operating system, app version and a random installation ID) so we
+can fix bugs; it is turned off in development builds. Analytics sends anonymous usage events that
+Firebase collects automatically (such as opening the App, screens and session length), device and
+app details, a random app-instance ID and an approximate region derived from your IP address. This
+data is not linked to a name, e-mail or account, does not include your game progress or the
+figures in <em>My real life</em>, and is not used by us for advertising. Google processes it under
+its own policy.</p>
 
 <h2>3. Online features (optional)</h2>
 <p>When you turn on <em>Online</em> in the App, it creates an <strong>anonymous account</strong>
@@ -62,12 +83,16 @@ deletes them. The optional daily reminder is a local notification scheduled on y
   players are hidden.</li>
   <li><strong>Scores and game records</strong> (score, net worth, age, ending, seed and the
   list of in-game moves) for leaderboards and the daily challenge "ghost".</li>
+  <li><strong>Two-player rooms</strong>: when you create or join a room, the server stores the room
+  code, the scenario, and your display name, final net worth and list of moves for that room. Only
+  the players who have submitted a result can see the results in that room, and only a name and net
+  worth are shown to the other player. Anyone who knows a room code can see which scenario it uses.</li>
   <li><strong>Linked account (optional)</strong>: if you choose <em>Link account</em> and sign in with
   Google or Apple, our server stores that account's ID and email address (with Apple you can hide your
   email). It is used only to give your saved data back on a new device. It is never shown to other
   players. We do not receive your password.</li>
   <li><strong>Cloud save</strong> of your game, only when online features are on: saved automatically when the app goes to the background or a game ends, and when you press backup.</li>
-  <li><strong>Recovery code</strong>, only when online features are on: a random code created on your device and kept in the device Keychain (it syncs through iCloud Keychain if you use it) and shown in the app. Our server keeps only a one-way hash of it, used to give your saved data back after you reinstall the app or change phones.</li>
+  <li><strong>Recovery code</strong> (app version 1.0.4 and earlier), only when online features are on: a random code created on your device and kept in the device Keychain (it syncs through iCloud Keychain if you use it) and shown in the app. Our server keeps only a one-way hash of it, used to give your saved data back after you reinstall the app or change phones.</li>
   <li><strong>Anonymous gameplay statistics</strong> (for example when a run starts or ends and
   its result) and <strong>error reports</strong> (error message and stack trace), used to balance
   the game and fix bugs.</li>
@@ -109,7 +134,7 @@ from children. If you believe a child has sent us data, contact us and we will d
 
 <h2>7. Sharing and retention</h2>
 <p>We share data only with providers needed to run the App: <strong>Supabase</strong> (online
-features and Android orders), <strong>Google</strong> (AdMob), <strong>Unity</strong> (ads on Android),
+features and Android orders), <strong>Google</strong> (AdMob and Firebase), <strong>Unity</strong> (ads on Android),
 <strong>SePay</strong> (bank transfer notifications on Android) and <strong>Apple / Google</strong>
 (purchases and optional account linking). Online
 data is kept until you delete it in the App or ask us to. Data held by Google or Apple follows
@@ -127,7 +152,7 @@ changes, the date above changes too.</p>
 <hr>
 
 <h1 id="vi">Chính sách quyền riêng tư</h1>
-<p class="updated">Cập nhật lần cuối: 16 tháng 11, 2026</p>
+<p class="updated">Cập nhật lần cuối: 5 tháng 12, 2026</p>
 <p>Chính sách này giải thích cách <strong>pcingame</strong> ("chúng tôi") xử lý thông tin trong
 trò chơi <strong>Đầu tư từ Đâu</strong> (Investor Life, "Ứng dụng"). Đây là trò chơi mô phỏng,
 chỉ dùng tiền ảo, không phải lời khuyên tài chính hay đầu tư.</p>
@@ -135,6 +160,9 @@ chỉ dùng tiền ảo, không phải lời khuyên tài chính hay đầu tư.
 <h2>1. Tóm tắt</h2>
 <ul>
   <li>Không cần đăng ký, không tên thật. Ván chơi lưu <strong>trên máy của bạn</strong>. Liên kết tài khoản Google hoặc Apple (để khôi phục dữ liệu) là tuỳ chọn.</li>
+  <li>Bản phát hành của Ứng dụng dùng <strong>Firebase Crashlytics và Analytics</strong> (Google), gửi
+  báo cáo lỗi và dữ liệu sử dụng ẩn danh <strong>kể cả khi tắt tính năng trực tuyến</strong> (mục 2). Dữ liệu
+  này không gắn với tên hay tài khoản và không dùng cho quảng cáo.</li>
   <li><strong>Tính năng trực tuyến là tuỳ chọn, mặc định tắt.</strong> Chỉ khi bạn bật, Ứng dụng
   mới gửi dữ liệu lên máy chủ (mục 3).</li>
   <li>Quảng cáo thưởng tự chọn xem (Google AdMob trên iOS, Unity Ads trên Android) và mua trong ứng dụng (App Store trên iOS, chuyển khoản ngân hàng trên Android).</li>
@@ -145,6 +173,23 @@ chỉ dùng tiền ảo, không phải lời khuyên tài chính hay đầu tư.
 <p>Tiến trình, cài đặt, các ván đã chơi và thành tựu nằm trong bộ nhớ của Ứng dụng, không gửi cho
 chúng tôi nếu bạn không bật trực tuyến. Gỡ Ứng dụng sẽ xoá chúng. Nhắc nhở hằng ngày (tuỳ chọn) là
 thông báo cục bộ đặt trên máy.</p>
+<p>Chế độ <em>Đời thật của tôi</em> (tuỳ chọn) nhờ bạn nhập vài con số (thu nhập, chi tiêu mỗi tháng,
+tiền mặt, nợ, mục tiêu và tuổi) để mở một ván mô phỏng. Các số này và ván đó chỉ nằm
+<strong>trên máy bạn</strong>: không bao giờ gửi lên máy chủ hay cho ai khác, không xuất hiện trên bảng
+xếp hạng hay phòng hai người, và không có trong bản sao lưu hay bản lưu đám mây. Bạn có thể xoá bất cứ
+lúc nào bằng nút <em>Xoá số của tôi</em>.</p>
+<p>Khi mở, Ứng dụng hỏi <strong>Firebase Remote Config</strong> (Google) số phiên bản mới nhất để
+báo bạn cập nhật. Việc này gửi cho Google một mã cài đặt ngẫu nhiên của Firebase, thông tin kỹ
+thuật (phiên bản app, hệ điều hành, ngôn ngữ và vùng) và địa chỉ IP; không gửi tiến trình chơi.
+Gỡ Ứng dụng là mã đó mất.</p>
+<p>Bản phát hành còn dùng <strong>Firebase Crashlytics</strong> và <strong>Firebase Analytics</strong>
+(Google), dù bạn có bật tính năng trực tuyến hay không. Crashlytics gửi báo cáo khi Ứng dụng gặp lỗi
+(chi tiết lỗi, kiểu máy, hệ điều hành, phiên bản app và một mã cài đặt ngẫu nhiên) để chúng tôi sửa
+lỗi; bản phát triển thì tắt. Analytics gửi các sự kiện sử dụng ẩn danh mà Firebase tự thu thập (như mở
+Ứng dụng, màn hình, thời lượng phiên), thông tin máy và app, mã ngẫu nhiên của app và vùng ước chừng
+suy ra từ địa chỉ IP. Dữ liệu này không gắn với tên, email hay tài khoản, không gồm tiến trình chơi
+hay các số trong <em>Đời thật của tôi</em>, và chúng tôi không dùng cho quảng cáo. Google xử lý theo
+chính sách riêng của họ.</p>
 
 <h2>3. Tính năng trực tuyến (tuỳ chọn)</h2>
 <p>Khi bạn bật <em>Trực tuyến</em>, Ứng dụng tạo một <strong>tài khoản ẩn danh</strong> (mã ngẫu nhiên,
@@ -154,12 +199,16 @@ không email, không mật khẩu) trên dịch vụ máy chủ <strong>Supabase
   ngữ xấu; người chơi khác có thể báo cáo; tên bị nhiều người báo cáo sẽ bị ẩn.</li>
   <li><strong>Điểm và ván chơi</strong> (điểm, tài sản, tuổi, kết cục, mã ván và danh sách nước đi)
   cho bảng xếp hạng và "bóng ma" thử thách ngày.</li>
+  <li><strong>Phòng hai người</strong>: khi bạn tạo hoặc vào phòng, máy chủ lưu mã phòng, kịch bản, và
+  tên hiển thị, tài sản cuối cùng, danh sách nước đi của bạn trong phòng đó. Chỉ những người đã nộp kết
+  quả mới xem được kết quả trong phòng, và người kia chỉ thấy tên cùng tài sản. Ai biết mã phòng đều
+  thấy phòng dùng kịch bản nào.</li>
   <li><strong>Tài khoản liên kết (tuỳ chọn)</strong>: nếu bạn bấm <em>Liên kết tài khoản</em> và đăng nhập
   Google hoặc Apple, máy chủ lưu mã tài khoản và email của tài khoản đó (với Apple bạn có thể ẩn email).
   Chỉ dùng để trả lại dữ liệu đã lưu khi bạn đổi máy, không hiện cho người chơi khác. Chúng tôi không
   nhận mật khẩu của bạn.</li>
   <li><strong>Bản lưu đám mây</strong>, chỉ khi bạn bật trực tuyến: tự lưu khi app chuyển xuống nền hoặc hết ván, và khi bạn bấm sao lưu.</li>
-  <li><strong>Mã khôi phục</strong>, chỉ khi bạn bật trực tuyến: mã ngẫu nhiên tạo trên thiết bị, giữ trong Keychain của máy (đồng bộ qua iCloud Keychain nếu bạn dùng) và hiện trong app. Máy chủ chỉ giữ bản băm một chiều của mã, dùng để trả lại dữ liệu đã lưu khi bạn cài lại app hoặc đổi máy.</li>
+  <li><strong>Mã khôi phục</strong> (bản 1.0.4 trở về trước), chỉ khi bạn bật trực tuyến: mã ngẫu nhiên tạo trên thiết bị, giữ trong Keychain của máy (đồng bộ qua iCloud Keychain nếu bạn dùng) và hiện trong app. Máy chủ chỉ giữ bản băm một chiều của mã, dùng để trả lại dữ liệu đã lưu khi bạn cài lại app hoặc đổi máy.</li>
   <li><strong>Thống kê ẩn danh</strong> (ví dụ lúc bắt đầu/kết thúc ván và kết quả) và
   <strong>báo lỗi</strong> (nội dung lỗi, vết ngăn xếp), để cân bằng game và sửa lỗi.</li>
 </ul>
@@ -199,7 +248,7 @@ em. Nếu bạn cho rằng một trẻ em đã gửi dữ liệu, hãy liên h�
 
 <h2>7. Chia sẻ và lưu giữ</h2>
 <p>Chỉ chia sẻ với các nhà cung cấp cần để chạy Ứng dụng: <strong>Supabase</strong> (trực tuyến),
-<strong>Google</strong> (AdMob), <strong>Unity</strong> (quảng cáo trên Android), <strong>SePay</strong> (báo
+<strong>Google</strong> (AdMob và Firebase), <strong>Unity</strong> (quảng cáo trên Android), <strong>SePay</strong> (báo
 chuyển khoản trên Android), <strong>Apple / Google</strong> (mua hàng và liên kết tài khoản tuỳ chọn). Dữ liệu trực tuyến được giữ
 đến khi bạn xoá trong Ứng dụng hoặc yêu cầu chúng tôi xoá. Dữ liệu do Google/Apple giữ theo chính
 sách của họ.</p>
